@@ -1,1 +1,5 @@
-In this page we will document all dates of the project's progress.
+**In this page we will document all dates of the project's progress.**
+
+* _16.9.2019_ - Selected the topic for our final project
+
+* _28.10.2019_ - Our initial meeting with the project's instructor Reuven Yegal, and our point of contact, Dima, from the company regarding the program requirement
