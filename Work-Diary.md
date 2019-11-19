@@ -3,3 +3,5 @@
 * _16.9.2019_ - Selected the topic for our final project
 
 * _6.11.2019_ - Our initial meeting with the project's instructor Reuven Yegal, and our point of contact, Dima, from the company regarding the program requirement
+
+* _19.11.2019_ - working on the offer report
