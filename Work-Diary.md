@@ -4,4 +4,6 @@
 
 * _6.11.2019_ - Our initial meeting with the project's instructor Reuven Yegal, and our point of contact, Dima, from the company regarding the program requirement
 
-* _19.11.2019_ - working on the offer report
+* _19.11.2019_ - Working on the offer report
+
+* _1.12.2019_ - Finishing touches to offer report 
