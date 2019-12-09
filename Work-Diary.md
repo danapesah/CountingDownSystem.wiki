@@ -7,3 +7,5 @@
 * _19.11.2019_ - Working on the offer report
 
 * _1.12.2019_ - Finishing touches to offer report 
+
+* _9.12.2019_ -Starting to write the code for project
