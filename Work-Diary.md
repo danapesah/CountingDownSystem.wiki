@@ -9,3 +9,7 @@
 * _1.12.2019_ - Finishing touches to offer report 
 
 * _9.12.2019_ -Starting to write the code for project
+
+* _23.12.2019_- Starting the countDown Window
+
+* _30.12.2019_ - Making the list and cards in CountDown window dynamic (Adding list/card)
