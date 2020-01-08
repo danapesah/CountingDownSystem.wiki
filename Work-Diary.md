@@ -13,3 +13,5 @@
 * _23.12.2019_- Starting the countDown Window
 
 * _30.12.2019_ - Making the list and cards in CountDown window dynamic (Adding list/card)
+
+* _8.1.2019_ - We met with our projectws instructor to review our process so far and added timeline function to the coundown component
