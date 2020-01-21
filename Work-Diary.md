@@ -14,4 +14,13 @@
 
 * _30.12.2019_ - Making the list and cards in CountDown window dynamic (Adding list/card)
 
-* _8.1.2019_ - We met with our projectws instructor to review our process so far and added timeline function to the coundown component
+* _8.1.2019_ - We met with our projectes instructor to review our process so far and added timeline function to the coundown component
+* _13.1.2019_- coding the operation window
+
+* _16.1.2019_- coding the message window and Status Window implementation
+
+* _19.1.2019_- Working on the alpha report
+
+* _20.1.2019_- meeting our new projectes instructor- Ruth ,and sending the  alpha report to Reuven
+
+* _22.1.2019_- Finishing touches to  alpha report
