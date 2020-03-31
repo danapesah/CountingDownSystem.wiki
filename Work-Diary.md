@@ -24,3 +24,15 @@
 * _20.1.2019_- meeting our new projectes instructor- Ruth ,and sending the  alpha report to Reuven
 
 * _22.1.2019_- Finishing touches to  alpha report
+
+* _1.3.2020_- starting backend
+
+* _5.3.2020_-  working on backend
+
+* _10.3.2020_-  working on countdown window
+
+* _27.3.2020_- Planning a schedule for the next semester.
+
+* _30.3.2020_-  working on backend
+
+* _31.3.2020_-  working on backend
