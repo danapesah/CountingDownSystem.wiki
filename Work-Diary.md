@@ -17,15 +17,22 @@
 * _20.1.2019_- meeting our new projectes instructor- Ruth ,and sending the  alpha report to Reuven
 * _22.1.2019_- Finishing touches to  alpha report
 
+* _1.2.2020_-coding the countdown window table 
+* _2.2.2020_-coding the countdown window table 
+* _5.2.2020_-coding the countdown window table - handeling rows
+* _7.2.2020_-coding the countdown window table - handeling colums
+* _10.2.2020_-coding the countdown window table - handeling events
+* _12.2.2020_-coding the countdown window table - deleting events
+* _14.2.2020_-coding the countdown window table - deleting rows
+* _23.2.2020 - adding delete button to filed status window.
+* _24.2.2020 - adding list and delete card button to filed status window.
 
-* _1.3.2020_- starting backend
+* _1.3.2020_- starting to develop the backend
 * _5.3.2020_-  working on backend
 * _10.3.2020_-  working on countdown window
 * _27.3.2020_- Planning a schedule for the next semester.
 * _30.3.2020_-  working on backend
 * _31.3.2020_-  working on backend- developed editing functionality  of tables 
-
-
 
 * _02.4.2020_-  Planning again schedule for the next semester.
 * _03.4.2020_ - Adding functionality of events duration before/after countdown time and disable editing in display mode.
@@ -47,7 +54,7 @@
 * _24.5.2020_ -developing udp server
 * _31.5.2020_-  developing on multiple events functionality 
 
-* _01.06.2020_-  developing socket io server 
+* _01.06.2020_- developing socket io server 
 * _03.06.2020_- developing socket io server and the simulator
 * _06.06.2020_- keep developing socket io server and the simulator 
-* _07.06.2020_-  Time from udp server in time window and Countdown window bar. developing socket io.
+* _07.06.2020_- Time from udp server in time window and Countdown window bar. developing socket io.
