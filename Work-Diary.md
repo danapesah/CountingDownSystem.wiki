@@ -58,3 +58,20 @@
 * _03.06.2020_- developing socket io server and the simulator
 * _06.06.2020_- keep developing socket io server and the simulator 
 * _07.06.2020_- Time from udp server in time window and Countdown window bar. developing socket io.
+* _09.06.2020_- keep developing socket io server and the simulator.
+* _12.06.2020_- handeling socket io errors .
+* _13.06.2020_- fixing bugs .
+* _15.06.2020_- fixing bugs .
+* _17.06.2020_- fixing bugs .
+* _18.06.2020_- fixing bugs .
+* _19.06.2020_- fixing bugs .
+* _22.06.2020_- fixing bugs .
+* _25.06.2020_- fixing bugs .
+* _27.06.2020_- fixing bugs .
+
+* _01.07.2020_- working on the Final report .
+* _02.07.2020_- working on the Final report and video .
+* _03.07.2020_- working on the Final report and video.
+* _04.07.2020_- working on the video and some css.
+* _06.07.2020_- handeling routes errors.
+
